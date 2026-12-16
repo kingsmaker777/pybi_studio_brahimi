@@ -1,0 +1,26 @@
+pybi-studio/
+├── app.py                       ✅ Home page
+├── requirements.txt             ✅
+├── README.md                    ✅
+├── DESIGN_NOTES.md              ✅
+├── AGENTS.md                    ✅
+├── src/
+│   ├── data_loader.py           ✅ Phase 1
+│   ├── quality.py               ✅ Phase 2
+│   ├── filters.py               ✅ Phase 3
+│   ├── charts.py                ✅ Phase 3
+│   ├── dashboard.py             ✅ Phase 4
+│   ├── ml.py                    ✅ Phase 5
+│   └── utils.py                 ✅ Phase 1
+├── pages/
+│   ├── 1_Load_Data.py           ✅
+│   ├── 2_Data_Quality.py        ✅
+│   ├── 3_Charts.py              ✅
+│   ├── 4_Dashboard.py           ✅
+│   └── 5_Machine_Learning.py    ✅
+├── data/samples/                ✅ 3 datasets (business, education, engineering)
+├── tests/
+│   ├── test_data_loader.py      ✅ 10 tests
+│   └── test_ml.py               ✅ 16 tests
+└── reports/
+    └── ai_use_report.md         ✅ table template
